@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/screenshots/01-shelf.webp" alt="墨读书房" width="900">
+<img src="https://moread.top/static/promo/github/01-shelf.webp" alt="墨读书房" width="900">
 
 <h1>墨读 MoRead</h1>
 
@@ -38,16 +38,16 @@
 
 ## 界面
 
-<img src="assets/screenshots/02-chat.webp" alt="AI 伴读对话" width="900">
+<img src="https://moread.top/static/promo/github/02-chat.webp" alt="AI 伴读对话" width="900">
 <p align="center"><sub>就着这本书聊，回答引用原文</sub></p>
 
-<img src="assets/screenshots/03-book.webp" alt="书籍详情" width="900">
+<img src="https://moread.top/static/promo/github/03-book.webp" alt="书籍详情" width="900">
 <p align="center"><sub>书详情：摘抄、概念、图谱、对话，都在一本书里</sub></p>
 
-<img src="assets/screenshots/04-sessions.webp" alt="历史会话" width="900">
+<img src="https://moread.top/static/promo/github/04-sessions.webp" alt="历史会话" width="900">
 <p align="center"><sub>读过的每一次对话都留着，可以回头翻</sub></p>
 
-<img src="assets/screenshots/05-report.webp" alt="周报月报" width="900">
+<img src="https://moread.top/static/promo/github/05-report.webp" alt="周报月报" width="900">
 <p align="center"><sub>周报月报：这个月你读了多少，想了什么</sub></p>
 
 ## 下载
@@ -59,13 +59,13 @@
 安装时系统会提示"未知来源"，允许一次即可。<br>
 也可以扫码下载：
 
-<img src="assets/qr/android-apk.png" alt="安卓下载二维码" width="150">
+<img src="https://moread.top/static/promo/github/android-apk.png" alt="安卓下载二维码" width="150">
 
 ### 微信小程序
 
 微信搜索 **MoRead墨读**，或扫码进入：
 
-<img src="assets/qr/miniprogram.jpg" alt="墨读微信小程序码" width="200">
+<img src="https://moread.top/static/promo/github/miniprogram.jpg" alt="墨读微信小程序码" width="200">
 
 > 二维码需要用相机或浏览器扫描，微信内可长按识别。
 
@@ -76,7 +76,7 @@
 ## 宣传片
 
 <a href="https://github.com/JackMere/MoRead-Product/releases/latest/download/moread-promo-16x9.mp4">
-  <img src="assets/poster/promo-16x9.jpg" alt="墨读宣传片" width="900">
+  <img src="https://moread.top/static/promo/github/promo-16x9.jpg" alt="墨读宣传片" width="900">
 </a>
 
 **[▶ 观看 52 秒宣传片（16:9，1920×1080）](https://github.com/JackMere/MoRead-Product/releases/latest/download/moread-promo-16x9.mp4)**
